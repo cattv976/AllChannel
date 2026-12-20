@@ -288,10 +288,12 @@
 {
 "name":"trueFILM2",
 "image":"https://cms.dmpcdn.com/livetv/2022/01/12/26725370-7374-11ec-91d2-797a50c5a656_webp_320.png",
-"url":"https://liveplayback.net/api/stream/v1/viewers?key=pk_a9a32fd4f073628c12ac9f7e728d49b9&stream=truefilm2",
-"referer":"https://kicksball.com/",
+"url":"https://liveplayback.net/api/stream/v1/viewers?key=pk_a9a32fd4f073628c12ac9f7e728d49b9&stream=amarintv",
+"referer":"https://kicksball.com/",  
 "info":"Server kicksball",
-"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"},
+"embed":"true",
+"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+"playInNatPlayer":"true"},
 
 {
 "name":"trueMOVIEHITS",
