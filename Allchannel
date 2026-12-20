@@ -256,7 +256,7 @@
 {
 "name":"Axn",
 "image":"https://cms.dmpcdn.com/livetv/2019/01/24/a1e34189-e612-4afa-b784-6a01215bc592.png",              
-"url":"https://kicksball.com/tv/axn-hd-413",
+"url":"https://argentina.streaming-api.xyz/kicksball/axn/media.m3u8",
 "referer":"https://kicksball.com/",
 "info":"Server kicksball",
 "playInNatPlayer":"true"},
@@ -264,7 +264,7 @@
 {
 "name":"Warnertv",
 "image":"https://ais-s.ais-vidnt.com/ais/play/origin/LIVE/channelicon/0105.png",
-"url":"https://kicksball.com/tv/warner-tv-282",
+"url":"https://liveplayback.net/api/stream/v1/viewers?key=pk_a9a32fd4f073628c12ac9f7e728d49b9&stream=axn",
 "referer":"https://kicksball.com/",
 "info":"Server kicksball",
 "playInNatPlayer":"true"},
