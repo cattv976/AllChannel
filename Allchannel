@@ -194,8 +194,9 @@
 "image":"https://ais-s.ais-vidnt.com/ais/play/origin/LIVE//channelicon/R_0148.png",
 "url":"https://kicksball.com/tv/hbo-274",
 "referer":"https://kicksball.com/",
-"info":"Server kicksball",
-"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"},
+"embed":"true",
+"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+"playInNatPlayer":"true"},
  	                 
 {
 "name":"HBOHits",
